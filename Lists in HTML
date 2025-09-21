@@ -1,0 +1,23 @@
+<!-- Lists in HTML-->
+
+<html>
+<body>
+<h1>Unordered and ordered lists</h1>
+<ul>
+    <h4>An unordered shopping list of your favorite foods</h4>
+    <br>
+    <img src ="https://png.pngtree.com/png-vector/20240708/ourmid/pngtree-fresh-vegetables-with-wicker-basket-png-image_13008114.png" 
+    width="100" height="100" style="float:right;">
+    <li>Tomato</li>
+    <li>Brinjal</li>
+    <li>Carrot</li>
+</ul>
+<h4>An ordered list of your all time top 5 favorite video games or movies</h4>
+<ol>
+    <li>Elden Ring</li>
+    <li>Fortnite</li>
+    <li>Minecraft</li>
+    </ol>
+
+</body>
+</html>
